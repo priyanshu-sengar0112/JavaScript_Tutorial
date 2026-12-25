@@ -118,7 +118,7 @@
 // Nested object (Object inside another object)
 
 const user1={
-     name: "Priyanshu Thakur",
+     name: "Priyanshu Sengar",
      Rollno: 21,
      amount:2800,
      address:{
