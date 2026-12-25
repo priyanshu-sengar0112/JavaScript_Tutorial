@@ -45,7 +45,7 @@ let a=20;
 const b=40;
 
 const addNumber=function(num1,num2){
-       const sum=num1+num2;
+       const sum = num1 + num2;
        return sum;
 }
 const result=addNumber(a,b);
